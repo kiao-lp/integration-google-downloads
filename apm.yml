@@ -1,0 +1,9 @@
+{
+  "name": "courtier-google-downloads",
+  "version": "0.1.0",
+  "description": "Client du courtier HTTP pour google_downloads",
+  "targets": [
+    "codex",
+    "claude"
+  ]
+}
