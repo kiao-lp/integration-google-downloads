@@ -4,7 +4,7 @@ document:
   role: PRIMARY_SOURCE
 ---
 
-# courtier-google-downloads
+# Google Downloads · accès contrôlé
 
 Distribution Go (OS, architecture, version) ou version des command-line tools Android, nom et taille/digest.
 

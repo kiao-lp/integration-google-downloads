@@ -1,9 +1,9 @@
 ---
-name: courtier-google-downloads
+name: managed-google-downloads
 description: Utiliser google_downloads via le socket M3 pour les opérations accordées au profil.
 ---
 
-# courtier-google-downloads
+# Google Downloads · accès contrôlé
 
 Depuis la racine de ce skill, appelle le client avec une opération et une ressource JSON.
 
